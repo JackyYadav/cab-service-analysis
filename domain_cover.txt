@@ -1,0 +1,7 @@
+Domain 1 → Booking & Operations     → Basic aggregations, GROUP BY, HAVING
+Domain 2 → Revenue Analysis         → Math functions, CASE WHEN, ORDER BY
+Domain 3 → Cancellation Analysis    → Filtering, NULL handling, subqueries
+Domain 4 → Customer Analysis        → Subqueries, CTEs, Window functions
+Domain 5 → Driver & Ratings         → Joins, Window functions, RANK
+Domain 6 → Location Intelligence    → GROUP BY, nested queries
+Domain 7 → Time-based Trends        → Date functions, EXTRACT, HOUR/MONTH
